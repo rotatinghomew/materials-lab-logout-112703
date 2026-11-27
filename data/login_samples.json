@@ -1,0 +1,62 @@
+[
+  {
+    "provider": "idp-a",
+    "subject": "p61",
+    "idp_session": "L01",
+    "terminal": "public-1",
+    "email": "contact@example.test",
+    "app": "records",
+    "app_session": "R1",
+    "project": "T1"
+  },
+  {
+    "provider": "idp-a",
+    "subject": "p61",
+    "idp_session": "L01",
+    "terminal": "public-1",
+    "email": "contact@example.test",
+    "app": "samples",
+    "app_session": "S1",
+    "project": "T1"
+  },
+  {
+    "provider": "idp-a",
+    "subject": "p61",
+    "idp_session": "L01",
+    "terminal": "public-1",
+    "email": "contact@example.test",
+    "app": "schedule",
+    "app_session": "P1",
+    "project": "T1"
+  },
+  {
+    "provider": "idp-a",
+    "subject": "p61",
+    "idp_session": "L01",
+    "terminal": "public-1",
+    "email": "contact@example.test",
+    "app": "schedule",
+    "app_session": "P2",
+    "project": "T2"
+  },
+  {
+    "provider": "idp-a",
+    "subject": "p61",
+    "idp_session": "L02",
+    "terminal": "office-9",
+    "email": "contact@example.test",
+    "app": "samples",
+    "app_session": "S2",
+    "project": "T2"
+  },
+  {
+    "provider": "idp-b",
+    "subject": "p28",
+    "idp_session": "L01",
+    "terminal": "public-2",
+    "email": "contact@example.test",
+    "app": "records",
+    "app_session": "R7",
+    "project": "T3"
+  }
+]

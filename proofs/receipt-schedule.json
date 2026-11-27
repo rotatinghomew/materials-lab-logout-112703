@@ -1,0 +1,14 @@
+{
+  "message": "receipt",
+  "at": 44,
+  "app": "schedule",
+  "action": "receipt",
+  "facts": {
+    "request": "Lout-7",
+    "app_sessions": [
+      "P1",
+      "P2"
+    ]
+  },
+  "public_key": "schedule.pub"
+}

@@ -1,0 +1,78 @@
+[
+  {
+    "at": 31,
+    "app": "samples",
+    "action": "offline",
+    "facts": {}
+  },
+  {
+    "at": 38,
+    "app": "terminal",
+    "action": "logout",
+    "facts": {
+      "provider": "idp-a",
+      "session": "L01",
+      "request": "Lout-7"
+    }
+  },
+  {
+    "at": 39,
+    "app": "records",
+    "action": "receipt",
+    "facts": {
+      "request": "Lout-7",
+      "app_sessions": [
+        "R1"
+      ]
+    }
+  },
+  {
+    "at": 43,
+    "app": "terminal",
+    "action": "login",
+    "facts": {
+      "provider": "idp-a",
+      "subject": "p62",
+      "session": "L03",
+      "terminal": "public-1"
+    }
+  },
+  {
+    "at": 44,
+    "app": "schedule",
+    "action": "receipt",
+    "facts": {
+      "request": "Lout-7",
+      "app_sessions": [
+        "P1",
+        "P2"
+      ]
+    }
+  },
+  {
+    "at": 49,
+    "app": "samples",
+    "action": "return",
+    "facts": {}
+  },
+  {
+    "at": 50,
+    "app": "samples",
+    "action": "receipt",
+    "facts": {
+      "request": "Lout-7",
+      "app_sessions": [
+        "S1"
+      ]
+    }
+  },
+  {
+    "at": 62,
+    "app": "idp-a",
+    "action": "global_logout",
+    "facts": {
+      "subject": "p61",
+      "request": "Lout-8"
+    }
+  }
+]

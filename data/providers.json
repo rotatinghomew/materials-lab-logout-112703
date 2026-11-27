@@ -1,0 +1,10 @@
+[
+  {
+    "id": "idp-a",
+    "entity": "urn:lab:provider:alpha"
+  },
+  {
+    "id": "idp-b",
+    "entity": "urn:lab:provider:beta"
+  }
+]

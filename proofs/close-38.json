@@ -1,0 +1,12 @@
+{
+  "message": "logout",
+  "at": 38,
+  "app": "terminal",
+  "action": "logout",
+  "facts": {
+    "provider": "idp-a",
+    "session": "L01",
+    "request": "Lout-7"
+  },
+  "public_key": "terminal.pub"
+}

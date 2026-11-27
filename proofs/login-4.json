@@ -1,0 +1,12 @@
+{
+  "message": "login",
+  "provider": "idp-a",
+  "subject": "p61",
+  "idp_session": "L01",
+  "terminal": "public-1",
+  "email": "contact@example.test",
+  "app": "schedule",
+  "app_session": "P2",
+  "project": "T2",
+  "public_key": "idp-a.pub"
+}

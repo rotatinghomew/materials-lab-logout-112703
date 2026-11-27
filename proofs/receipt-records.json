@@ -1,0 +1,13 @@
+{
+  "message": "receipt",
+  "at": 39,
+  "app": "records",
+  "action": "receipt",
+  "facts": {
+    "request": "Lout-7",
+    "app_sessions": [
+      "R1"
+    ]
+  },
+  "public_key": "records.pub"
+}

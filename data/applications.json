@@ -1,0 +1,17 @@
+[
+  {
+    "id": "records",
+    "issuer": "urn:lab:sp:records",
+    "protocol": "backchannel"
+  },
+  {
+    "id": "samples",
+    "issuer": "urn:lab:sp:samples",
+    "protocol": "backchannel"
+  },
+  {
+    "id": "schedule",
+    "issuer": "urn:lab:sp:schedule",
+    "protocol": "backchannel"
+  }
+]

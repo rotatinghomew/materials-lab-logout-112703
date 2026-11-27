@@ -1,0 +1,11 @@
+{
+  "message": "global_logout",
+  "at": 62,
+  "app": "idp-a",
+  "action": "global_logout",
+  "facts": {
+    "subject": "p61",
+    "request": "Lout-8"
+  },
+  "public_key": "idp-a.pub"
+}
